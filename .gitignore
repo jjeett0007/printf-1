@@ -1,0 +1,13 @@
+# -*- mode: gitignore; -*-
+*~
+<<<<<<< HEAD
+=======
+
+# putchar
+_putchar.c
+
+# main
+*-main.c
+>>>>>>> origin/master
+config.bat
+node_modules
